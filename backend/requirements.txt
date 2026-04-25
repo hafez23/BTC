@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+firebase-admin
+faiss-cpu
+numpy
+opencv-python-headless
+torch
+torchvision
+pillow
+python-dotenv
+pydantic
+scikit-learn

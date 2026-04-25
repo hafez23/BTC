@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: btc-dna-backend
+    env: python
+    buildCommand: "pip install -r backend/requirements.txt"
+    startCommand: "cd backend && python -m uvicorn main:app --host 0.0.0.0 --port 10000"
+    envVars:
+      - key: ADMIN_SECRET_KEY
+        value: admin123
+      - key: FIREBASE_STORAGE_BUCKET
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false

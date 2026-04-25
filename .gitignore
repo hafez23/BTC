@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+backend/venv/
+backend/__pycache__/
+backend/data/faiss_index.bin
+*.log
+.DS_Store
